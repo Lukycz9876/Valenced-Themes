@@ -3,7 +3,7 @@
 	"id": "luky-cz.old-onyx",
 	"name": "Old Onyx",
 	"description": "Brings back the old Onyx theme before Discord refreshed.",
-	"author": "Luky_cz <975732907316506646> (https://discord.com/users/975732907316506646 \"Discord\")",
+	"author": "Luky_cz <975732907316506646> (https://discord.com/users/975732907316506646 \"Discord\") (https://github.com/Lukycz9876 \"GitHub\")",
 	"version": "1.0.0",
 	"dependencies": {
 		"valenced.api": {
