@@ -1,5 +1,5 @@
 /**
- * Old Midnight. Brings back the old midnight theme before Discord refreshed.
+ * Old Onyx. Brings back the old Onyx theme before Discord refreshed.
  * Light is left out and keeps Discord's colours.
  */
 
@@ -1137,11 +1137,11 @@ const colors: ThemeColors = {
 export default plugin({
 	// Registering in preInit means a picked theme is ready before Discord draws anything
 	preInit({ themes }) {
-		themes.registerGroup('Valenced-Themes', {
-			name: 'Old Onyx',
+		themes.registerGroup('lukycz-themes', {
+			name: 'Luky_cz Themes',
 		})
 
-		themes.registerTheme('Valenced-Themes', 'old-onyx', {
+		themes.registerTheme('lukycz-themes', 'old-onyx', {
 			name: 'Old Onyx',
 			description: 'Brings back the old Onyx theme before Discord refreshed.',
 			getColors: () => colors,
