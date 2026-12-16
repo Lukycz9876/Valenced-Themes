@@ -4,7 +4,7 @@
 	"name": "Old Onyx",
 	"description": "Brings back the old Onyx theme before Discord refreshed.",
 	"author": "Luky_cz <975732907316506646> (https://github.com/Lukycz9876 \"GitHub\")",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"dependencies": {
 		"valenced.api": {
 			"version": ">=1 <2"
