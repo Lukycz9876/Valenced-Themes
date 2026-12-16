@@ -64,8 +64,8 @@ const colors: ThemeColors = {
 			BUTTON_OUTLINE_PRIMARY_TEXT: '#ffffff',
 			CARD_BACKGROUND_DEFAULT: '#131318',
 			CARD_BORDER_DEFAULT: '#6c6f7c24',
-			CARD_MUTED_BG: '#bcc1fa1a', // colours grouped Settings and action-sheet rows, and...
-			CARD_MUTED_PRESSED_BG: '#6c6f7c20',
+			CARD_MUTED_BG: '#6c6f7c29', // colours grouped Settings and action-sheet rows, and...
+			CARD_MUTED_PRESSED_BG: '#6c6f7c1f',
 			CARD_PRIMARY_PRESSED_BG: '#0c0c10',
 			CARD_SECONDARY_BACKGROUND_ACTIVE: '#08080b',
 			CARD_SECONDARY_BACKGROUND_DEFAULT: '#0c0c10', // colours the surface of a native secondary Card
@@ -810,7 +810,7 @@ const colors: ThemeColors = {
 			BUTTON_OUTLINE_PRIMARY_TEXT: '#ffffff',
 			CARD_BACKGROUND_DEFAULT: '#131318',
 			CARD_BORDER_DEFAULT: '#6c6f7c24',
-			CARD_MUTED_BG: '#6c6f7c29', // colours grouped Settings and action-sheet rows, and...
+			CARD_MUTED_BG: '#bcc1fa1a', // colours grouped Settings and action-sheet rows, and...
 			CARD_MUTED_PRESSED_BG: '#6c6f7c1f',
 			CARD_PRIMARY_PRESSED_BG: '#0c0c10',
 			CARD_SECONDARY_BACKGROUND_ACTIVE: '#08080b',
