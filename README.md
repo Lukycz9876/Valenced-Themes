@@ -4,11 +4,12 @@ https://lukycz9876.github.io/Valenced-Themes
 # Valenced Themes:
 This repository is used for my Valenced Discord themes.
 
-I am very new to this so dont expect the best themes, but I try 😅.
+I'm still pretty new to this, so don't expect the best themes—I'm trying my best though!😅
 
 ## My Themes:
 
 ### Old Onyx
+
 <details>
 <summary>Click to view</summary>
 
