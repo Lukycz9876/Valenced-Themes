@@ -8,45 +8,13 @@
       "description": "Brings back the old Onyx theme before Discord refreshed.",
       "author": "Luky_cz <975732907316506646> (https://github.com/Lukycz9876 \"GitHub\")",
       "channels": {
-        "latest": "1.0.3"
+        "latest": "1.0.0"
       },
       "versions": {
-        "1.0.1": {
-          "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.old-onyx@1.0.1.zip",
-          "sha256": "55826444eca8e22063ee93c83975c8b24b3fa3d975a8686497719d982feb3171",
-          "size": 4565,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            },
-            "valenced.api.themes": {
-              "version": "*"
-            }
-          }
-        },
-        "1.0.2": {
-          "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.old-onyx@1.0.2.zip",
-          "sha256": "a8bd01f401d5295c89df154587df91cc28beaf490ad9b88cefdaaab42ab6e53e",
-          "size": 4567,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            },
-            "valenced.api.themes": {
-              "version": "*"
-            }
-          }
-        },
-        "1.0.3": {
-          "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.old-onyx@1.0.3.zip",
-          "sha256": "e09921b149dc4dd00fd22efc0d7abec89eae561aae707978c638cc2c3b7fe156",
-          "size": 4540,
+        "1.0.0": {
+          "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.old-onyx@1.0.0.zip",
+          "sha256": "55a1d8dc7cb68308c257209bddbc81da764513aeb0fccc468c94d4a0a01c8263",
+          "size": 4532,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
