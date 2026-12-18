@@ -3,8 +3,8 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"build": "valenced-plugin build",
-		"build:dev": "valenced-plugin build --dev",
+		"build": "valenced-plugin build --plugins-dir themes",
+		"build:dev": "valenced-plugin build --dev --plugins-dir themes",
 		"generate-index": "valenced-plugin generate-index",
 		"plan-releases": "valenced-plugin plan-releases --plugins-dir themes",
 		"serve": "valenced-plugin serve",
