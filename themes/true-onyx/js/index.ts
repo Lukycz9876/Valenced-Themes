@@ -13,7 +13,7 @@ import type { ThemeColors } from '@valenced/themes-api/types'
 const colors: ThemeColors = {
 	semantic: {
 		midnight: {
-			ANDROID_NAVIGATION_SCRIM_BACKGROUND: '#00000000', // colours the navigation strip while the picker is open
+			ANDROID_NAVIGATION_SCRIM_BACKGROUND: '#000000', // colours the navigation strip while the picker is open
 			BACKGROUND_BASE_LOWER: '#000000', // colours the fades behind the server profile bar and...
 			BACKGROUND_CODE: '#97979f15', // colours inline code and fenced-code backgrounds
 			BACKGROUND_MOD_NORMAL: '#97979f15', // colours the Boost Goal pill background
@@ -51,7 +51,7 @@ const colors: ThemeColors = {
 			MOBILE_VOICE_MESSAGE_RECORDING_LOCK_BACKGROUND_DEFAULT: '#000000',
 			MODAL_BACKGROUND: '#000000',
 			MODAL_FOOTER_BACKGROUND: '#000000',
-			SPOILER_HIDDEN_BACKGROUND: '#1e1e1e', // colours the cover over hidden spoiler text
+			REACTION_BACKGROUND_DEFAULT: '#97979f15', // colours the unselected forum reaction fill
 			VOICE_VIDEO_VIDEO_TILE_BACKGROUND: '#97979f15',
 		},
 	},
