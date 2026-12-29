@@ -15,12 +15,12 @@ const colors: ThemeColors = {
 		midnight: {
 			ANDROID_NAVIGATION_SCRIM_BACKGROUND: '#00000000', // colours the navigation strip while the picker is open
 			BACKGROUND_BASE_LOWER: '#000000', // colours the fades behind the server profile bar and...
-			BACKGROUND_BASE_LOWEST: '#00000000', // colours the outer app canvas behind the server rail and...
 			BACKGROUND_CODE: '#97979f15', // colours inline code and fenced-code backgrounds
 			BACKGROUND_MOD_NORMAL: '#97979f15', // colours the Boost Goal pill background
 			BACKGROUND_MOD_STRONG: '#97979f15', // fills lower-priority mention count pills and the...
 			BACKGROUND_MOD_SUBTLE: '#97979f15', // colours the highlighted context-menu action
 			BACKGROUND_SURFACE_HIGH: '#000000', // fills raised cards and the ring around the unread Pinned...
+			BACKGROUND_SURFACE_HIGHEST: '#000000', // colours the default toast surface
 			CARD_BACKGROUND_DEFAULT: '#97979f15',
 			CARD_MUTED_BG: '#97979f15', // colours grouped Settings and action-sheet rows, and...
 			CARD_SECONDARY_BACKGROUND_DEFAULT: '#97979f15', // colours the surface of a native secondary Card
@@ -51,6 +51,7 @@ const colors: ThemeColors = {
 			MOBILE_VOICE_MESSAGE_RECORDING_LOCK_BACKGROUND_DEFAULT: '#000000',
 			MODAL_BACKGROUND: '#000000',
 			MODAL_FOOTER_BACKGROUND: '#000000',
+			SPOILER_HIDDEN_BACKGROUND: '#1e1e1e', // colours the cover over hidden spoiler text
 			VOICE_VIDEO_VIDEO_TILE_BACKGROUND: '#97979f15',
 		},
 	},
