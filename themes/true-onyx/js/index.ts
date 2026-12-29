@@ -64,7 +64,7 @@ export default plugin({
 		})
 
 		themes.registerTheme('lukycz-themes', 'true-onyx', {
-			name: 'Old Onyx',
+			name: 'True Onyx',
 			description: 'Turns your Discord into the True Onyx experience.',
 			getColors: () => colors,
 		})
