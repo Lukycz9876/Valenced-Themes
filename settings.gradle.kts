@@ -35,7 +35,10 @@ val pluginRoots = listOf("plugins", "themes")
 // Plugins without `src/main` are JS-only and are packaged without a Gradle project.
 pluginRoots.forEach { root ->
     file(root).listFiles()
-        ?.filter { it.isDirectory && File(it, "src/main").isDirectory }
+        ?.filter {
+            it.isDirectory &&
+                (File(it, "src/main").isDirectory || File(it, "src/ios").isDirectory)
+        }
         ?.sortedBy { it.name }
         ?.forEach { dir -> include(":$root:${dir.name}") }
 }
