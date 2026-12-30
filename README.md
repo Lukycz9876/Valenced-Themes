@@ -6,7 +6,7 @@ https://lukycz9876.github.io/Valenced-Themes
 
 This repository holds my themes for Valenced.
 
-I'm still pretty new to this, so don't expect the best themes — I'm trying my best though! 😅
+I'm still pretty new to this, so don't expect the best themes — I'm trying my best though!
 
 ## My Themes
 
