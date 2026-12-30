@@ -1,24 +1,19 @@
-### Add this repository to your plugins:
+**Add this repository to your plugins:**
+
 https://lukycz9876.github.io/Valenced-Themes
 
-# Valenced Themes:
-This repository is used for my Valenced Discord themes.
+# Valenced Themes
 
-I'm still pretty new to this, so don't expect the best themes—I'm trying my best though!😅
+This repository holds my themes for Valenced.
 
-## My Themes:
+I'm still pretty new to this, so don't expect the best themes — I'm trying my best though! 😅
 
-### Old Onyx
+## My Themes
 
-<details>
-<summary>Click to view</summary>
+- **Old Onyx**
 
-Brings back the old Onyx theme before Discord refreshed.
+  Miss the old Onyx look from before Discord's refresh? This theme brings it back.
 
-| Original | Old Onyx |
-| --- | --- |
-| ![Original 1](https://github.com/Lukycz9876/Valenced-Themes/blob/main/pictures/Original%201.png) | ![Old Onyx 1](https://github.com/Lukycz9876/Valenced-Themes/blob/main/pictures/Old%20Onyx%201.png) |
-| ![Original 2](https://github.com/Lukycz9876/Valenced-Themes/blob/main/pictures/Original%202.png) | ![Old Onyx 2](https://github.com/Lukycz9876/Valenced-Themes/blob/main/pictures/Old%20Onyx%202.png) |
-| ![Original 3](https://github.com/Lukycz9876/Valenced-Themes/blob/main/pictures/Original%203.png) | ![Old Onyx 3](https://github.com/Lukycz9876/Valenced-Themes/blob/main/pictures/Old%20Onyx%203.png) |
-| ![Original 4](https://github.com/Lukycz9876/Valenced-Themes/blob/main/pictures/Original%204.png) | ![Old Onyx 4](https://github.com/Lukycz9876/Valenced-Themes/blob/main/pictures/Old%20Onyx%204.png) |
-</details>
+- **True Onyx**
+
+  Ever feel like Discord's Onyx colours aren't actually the darkest? This theme makes your Onyx true black.
