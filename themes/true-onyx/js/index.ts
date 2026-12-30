@@ -1,5 +1,5 @@
 /**
- * True Onyx. Turns your Discord into the True Onyx experience.
+ * True Onyx. Pushes Discord's Onyx to true black with deeper, darker surfaces.
  * Made with the Valenced theme studio. Goes in the plugin template's `themes/` folder next to manifest.json.
  * Ash, Dark, Light are left out and keep Discord's colours.
  */
@@ -71,7 +71,7 @@ export default plugin({
 
 		themes.registerTheme('lukycz-themes', 'true-onyx', {
 			name: 'True Onyx',
-			description: 'Turns your Discord into the True Onyx experience.',
+			description: 'Pushes Discord's Onyx to true black with deeper, darker surfaces.',
 			getColors: () => colors,
 		})
 	},
