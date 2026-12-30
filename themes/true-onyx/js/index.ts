@@ -46,8 +46,8 @@ const colors: ThemeColors = {
 			MOBILE_GUILDBAR_ICON_BACKGROUND_DEFAULT: '#97979f15', // colours unselected server tiles in the rail
 			MOBILE_CHATINPUT_BACKGROUND_ACTIVE: '#000000', // colours the focused message composer background
 			MOBILE_CHATINPUT_BACKGROUND_DEFAULT: '#000000', // colours the message-composer surface
-			MOBILE_CHATINPUT_BORDER_ACTIVE: '#97979f4d', // colours the outline of the focused message composer
-			MOBILE_CHATINPUT_BORDER_DEFAULT: '#97979f4d', // colours the thin outline around the composer
+			MOBILE_CHATINPUT_BORDER_ACTIVE: '#97979f29', // colours the outline of the focused message composer
+			MOBILE_CHATINPUT_BORDER_DEFAULT: '#97979f29', // colours the thin outline around the composer
 			MOBILE_KEYBOARD_PANEL_BACKGROUND: '#000000',
 			MOBILE_SEGMENTED_CONTROL_BACKGROUND: '#97979f15', // colours the background behind the Family Centre tabs
 			MOBILE_SEGMENTED_CONTROL_INDICATOR_BACKGROUND: '#97979f15', // colours the selected tab indicator in Family Centre
