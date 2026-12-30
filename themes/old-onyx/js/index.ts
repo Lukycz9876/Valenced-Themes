@@ -1,5 +1,5 @@
 /**
- * Old Onyx. Brings back the old Onyx theme before Discord refreshed.
+ * Old Onyx. Restores the classic Onyx look from before Discord's refresh.
  * Made with the Valenced theme studio. Goes in the plugin template's `themes/` folder next to manifest.json.
  * Ash, Dark, Light are left out and keep Discord's colours.
  */
@@ -398,7 +398,7 @@ export default plugin({
 
 		themes.registerTheme('lukycz-themes', 'old-onyx', {
 			name: 'Old Onyx',
-			description: 'Brings back the old Onyx theme before Discord refreshed.',
+			description: 'Restores the classic Onyx look from before Discord's refresh.',
 			getColors: () => colors,
 		})
 	},
