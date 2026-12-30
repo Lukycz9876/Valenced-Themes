@@ -1,5 +1,6 @@
 /**
  * True Onyx. Turns your Discord into the True Onyx experience.
+ * Made with the Valenced theme studio. Goes in the plugin template's `themes/` folder next to manifest.json.
  * Ash, Dark, Light are left out and keep Discord's colours.
  */
 
@@ -18,7 +19,7 @@ const colors: ThemeColors = {
 			BACKGROUND_BASE_LOWER: '#000000', // colours the fades behind the server profile bar and...
 			BACKGROUND_CODE: '#97979f15', // colours inline code and fenced-code backgrounds
 			BACKGROUND_MOD_NORMAL: '#97979f15', // colours the Boost Goal pill background
-			BACKGROUND_MOD_STRONG: '#97979f15', // fills lower-priority mention count pills and the...
+			BACKGROUND_MOD_STRONG: '#0c0c0d', // fills lower-priority mention count pills and the...
 			BACKGROUND_MOD_SUBTLE: '#97979f15', // colours the highlighted context-menu action
 			BACKGROUND_SURFACE_HIGH: '#000000', // fills raised cards and the ring around the unread Pinned...
 			BACKGROUND_SURFACE_HIGHEST: '#000000', // colours the default toast surface
