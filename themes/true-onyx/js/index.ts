@@ -28,6 +28,7 @@ const colors: ThemeColors = {
 			EMBED_BACKGROUND: '#97979f15', // colours V2 container backgrounds
 			EMBED_BACKGROUND_ALTERNATE: '#97979f15',
 			CHANNEL_BACKGROUND_DEFAULT: '#000000', // colours the message-list background
+			CHANNELS_DEFAULT: '#212121',
 			CHANNELTEXTAREA_BACKGROUND: '#000000',
 			CHAT_BANNER_BG: '#000000', // colours the add-channel banner surface
 			INPUT_BACKGROUND_DEFAULT: '#00000000', // fills the Settings search field, password inputs, and...
@@ -44,7 +45,6 @@ const colors: ThemeColors = {
 			MOBILE_FLOATINGBAR_BACKGROUND: '#000000', // colours the floating profile-bar surface
 			MOBILE_FLOATINGBAR_BACKGROUND_NAMEPLATE: '#000000', // colours the profile bar backing when a nameplate is active
 			MOBILE_GUILDBAR_ICON_BACKGROUND_DEFAULT: '#97979f15', // colours unselected server tiles in the rail
-			MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED: '#97979f27',
 			MOBILE_CHATINPUT_BACKGROUND_ACTIVE: '#000000', // colours the focused message composer background
 			MOBILE_CHATINPUT_BACKGROUND_DEFAULT: '#000000', // colours the message-composer surface
 			MOBILE_CHATINPUT_BORDER_ACTIVE: '#97979f4d', // colours the outline of the focused message composer
@@ -57,11 +57,7 @@ const colors: ThemeColors = {
 			MOBILE_VOICE_MESSAGE_RECORDING_LOCK_BACKGROUND_DEFAULT: '#000000',
 			MODAL_BACKGROUND: '#000000',
 			MODAL_FOOTER_BACKGROUND: '#000000',
-			PROFILE_GRADIENT_ROLE_PILL_BACKGROUND: '#97979f15',
-			PROFILE_GRADIENT_ROLE_PILL_BORDER: '#97979f3d',
-			PROFILE_GRADIENT_SECTION_BOX: '#97979f3d',
 			REACTION_BACKGROUND_DEFAULT: '#97979f15', // colours the unselected forum reaction fill
-			USER_PROFILE_CONTAINER_BACKGROUND: '#97979f15',
 		},
 	},
 }
