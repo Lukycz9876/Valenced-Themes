@@ -66,12 +66,12 @@ export default plugin({
 	// Registering in preInit means a picked theme is ready before Discord draws anything
 	preInit({ themes }) {
 		themes.registerGroup('lukycz-themes', {
-			name: 'Luky_cz Themes',
+			name: "Luky_cz Themes",
 		})
 
 		themes.registerTheme('lukycz-themes', 'true-onyx', {
-			name: 'True Onyx',
-			description: 'Pushes Discord's Onyx to true black with deeper, darker surfaces.',
+			name: "True Onyx",
+			description: "Pushes Discord's Onyx to true black with deeper, darker surfaces.",
 			getColors: () => colors,
 		})
 	},
