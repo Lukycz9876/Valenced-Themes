@@ -50,7 +50,7 @@
       "description": "Turns your Discord into the True Onyx experience.",
       "author": "Luky_cz <975732907316506646> (https://github.com/Lukycz9876 \"GitHub\")",
       "channels": {
-        "beta": "1.0.0-dev1"
+        "beta": "1.0.0-dev2"
       },
       "versions": {
         "1.0.0-beta1": {
@@ -89,6 +89,22 @@
           "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.true-onyx@1.0.0-dev1.zip",
           "sha256": "c96fe86b35894426b94ffbbec92d34bd2f6b6b8ea9369f31fee6a814f66f3648",
           "size": 1290,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.0-dev2": {
+          "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.true-onyx@1.0.0-dev2.zip",
+          "sha256": "b803dad55c9b8a5ec3ffa94094b43a2dea30adb3217d3ddc03350f16b4dd37d0",
+          "size": 1237,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
