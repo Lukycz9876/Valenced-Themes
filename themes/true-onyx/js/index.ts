@@ -13,7 +13,8 @@ import type { ThemeColors } from '@valenced/themes-api/types'
 const colors: ThemeColors = {
 	semantic: {
 		midnight: {
-			ANDROID_NAVIGATION_SCRIM_BACKGROUND: '#000000', // colours the navigation strip while the picker is open
+			ANDROID_NAVIGATION_BAR_BACKGROUND: '#000000',
+			ANDROID_NAVIGATION_SCRIM_BACKGROUND: '#00000080', // colours the navigation strip while the picker is open
 			BACKGROUND_BASE_LOWER: '#000000', // colours the fades behind the server profile bar and...
 			BACKGROUND_CODE: '#97979f15', // colours inline code and fenced-code backgrounds
 			BACKGROUND_MOD_NORMAL: '#97979f15', // colours the Boost Goal pill background
@@ -21,14 +22,15 @@ const colors: ThemeColors = {
 			BACKGROUND_MOD_SUBTLE: '#97979f15', // colours the highlighted context-menu action
 			BACKGROUND_SURFACE_HIGH: '#000000', // fills raised cards and the ring around the unread Pinned...
 			BACKGROUND_SURFACE_HIGHEST: '#000000', // colours the default toast surface
-			CARD_BACKGROUND_DEFAULT: '#97979f15',
 			CARD_MUTED_BG: '#97979f15', // colours grouped Settings and action-sheet rows, and...
 			CARD_SECONDARY_BACKGROUND_DEFAULT: '#97979f15', // colours the surface of a native secondary Card
 			CONTROL_SECONDARY_BACKGROUND_DEFAULT: '#97979f15', // colours the fill of secondary and tertiary buttons
 			EMBED_BACKGROUND: '#97979f15', // colours V2 container backgrounds
 			EMBED_BACKGROUND_ALTERNATE: '#97979f15',
 			CHANNEL_BACKGROUND_DEFAULT: '#000000', // colours the message-list background
+			CHANNELTEXTAREA_BACKGROUND: '#000000',
 			CHAT_BANNER_BG: '#000000', // colours the add-channel banner surface
+			INPUT_BACKGROUND_DEFAULT: '#00000000', // fills the Settings search field, password inputs, and...
 			INTERACTIVE_BACKGROUND_ACTIVE: '#97979f15', // colours the selected emoji-category highlight
 			MOBILE_ACTIONSHEET_BACKGROUND: '#000000', // colours the Settings hub, Password page header, channel...
 			MOBILE_ACTIONSHEET_GRADIENT_BACKGROUND_DEFAULT: '#000000', // colours the native message action sheet background
@@ -36,13 +38,17 @@ const colors: ThemeColors = {
 			MOBILE_COACHMARK_BACKGROUND_DEFAULT: '#000000',
 			MOBILE_COMMAND_CATEGORIES_BACKGROUND: '#000000', // colours the command picker category bar
 			MOBILE_EMBED_BACKGROUND_DEFAULT: '#97979f15',
+			MOBILE_EMOJI_BUTTON_BACKGROUND: '#97979f15', // colours the quick-reaction button backgrounds
 			MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT: '#000000', // colours the expression-picker surface behind the emoji grid
 			MOBILE_FLOATING_ACCESSORY_BACKGROUND: '#000000', // colours the command suggestion panel background
 			MOBILE_FLOATINGBAR_BACKGROUND: '#000000', // colours the floating profile-bar surface
 			MOBILE_FLOATINGBAR_BACKGROUND_NAMEPLATE: '#000000', // colours the profile bar backing when a nameplate is active
 			MOBILE_GUILDBAR_ICON_BACKGROUND_DEFAULT: '#97979f15', // colours unselected server tiles in the rail
+			MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED: '#97979f27',
 			MOBILE_CHATINPUT_BACKGROUND_ACTIVE: '#000000', // colours the focused message composer background
 			MOBILE_CHATINPUT_BACKGROUND_DEFAULT: '#000000', // colours the message-composer surface
+			MOBILE_CHATINPUT_BORDER_ACTIVE: '#97979f4d', // colours the outline of the focused message composer
+			MOBILE_CHATINPUT_BORDER_DEFAULT: '#97979f4d', // colours the thin outline around the composer
 			MOBILE_KEYBOARD_PANEL_BACKGROUND: '#000000',
 			MOBILE_SEGMENTED_CONTROL_BACKGROUND: '#97979f15', // colours the background behind the Family Centre tabs
 			MOBILE_SEGMENTED_CONTROL_INDICATOR_BACKGROUND: '#97979f15', // colours the selected tab indicator in Family Centre
@@ -51,8 +57,11 @@ const colors: ThemeColors = {
 			MOBILE_VOICE_MESSAGE_RECORDING_LOCK_BACKGROUND_DEFAULT: '#000000',
 			MODAL_BACKGROUND: '#000000',
 			MODAL_FOOTER_BACKGROUND: '#000000',
+			PROFILE_GRADIENT_ROLE_PILL_BACKGROUND: '#97979f15',
+			PROFILE_GRADIENT_ROLE_PILL_BORDER: '#97979f3d',
+			PROFILE_GRADIENT_SECTION_BOX: '#97979f3d',
 			REACTION_BACKGROUND_DEFAULT: '#97979f15', // colours the unselected forum reaction fill
-			VOICE_VIDEO_VIDEO_TILE_BACKGROUND: '#97979f15',
+			USER_PROFILE_CONTAINER_BACKGROUND: '#97979f15',
 		},
 	},
 }
