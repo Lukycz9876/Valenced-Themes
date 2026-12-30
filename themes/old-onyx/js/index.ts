@@ -393,12 +393,12 @@ export default plugin({
 	// Registering in preInit means a picked theme is ready before Discord draws anything
 	preInit({ themes }) {
 		themes.registerGroup('lukycz-themes', {
-			name: 'Luky_cz Themes',
+			name: "Luky_cz Themes",
 		})
 
 		themes.registerTheme('lukycz-themes', 'old-onyx', {
-			name: 'Old Onyx',
-			description: 'Restores the classic Onyx look from before Discord's refresh.',
+			name: "Old Onyx",
+			description: "Restores the classic Onyx look from before Discord's refresh.",
 			getColors: () => colors,
 		})
 	},
