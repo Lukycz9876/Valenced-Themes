@@ -28,8 +28,6 @@ const colors: ThemeColors = {
 			EMBED_BACKGROUND: '#97979f15', // colours V2 container backgrounds
 			EMBED_BACKGROUND_ALTERNATE: '#97979f15',
 			CHANNEL_BACKGROUND_DEFAULT: '#000000', // colours the message-list background
-			CHANNELS_DEFAULT: '#212121',
-			CHANNELTEXTAREA_BACKGROUND: '#000000',
 			CHAT_BANNER_BG: '#000000', // colours the add-channel banner surface
 			INPUT_BACKGROUND_DEFAULT: '#00000000', // fills the Settings search field, password inputs, and...
 			INTERACTIVE_BACKGROUND_ACTIVE: '#97979f15', // colours the selected emoji-category highlight
@@ -58,6 +56,7 @@ const colors: ThemeColors = {
 			MODAL_BACKGROUND: '#000000',
 			MODAL_FOOTER_BACKGROUND: '#000000',
 			REACTION_BACKGROUND_DEFAULT: '#97979f15', // colours the unselected forum reaction fill
+			REACTION_BORDER_DEFAULT: '#97979f29', // colours the unselected forum reaction border
 		},
 	},
 }
