@@ -8,14 +8,15 @@
       "name": "Old Onyx",
       "description": "Restores the classic Onyx look from before Discord's refresh.",
       "author": "Luky_cz <975732907316506646> (https://github.com/Lukycz9876 \"GitHub\")",
+      "icon": "ThemeDarkIcon",
       "channels": {
         "latest": "1.0.0"
       },
       "versions": {
         "1.0.0": {
           "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.old-onyx@1.0.0.zip",
-          "sha256": "edd6a382040534c5ec39af857d4946afb2ada1d2fbaec99b5c73df756cbd548a",
-          "size": 4186,
+          "sha256": "deba8eadbbad99ecefd2bfef5bb91de404d215b2fdea2a084e88551b6338affa",
+          "size": 4201,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -34,30 +35,15 @@
       "name": "True Onyx",
       "description": "Pushes Discord's Onyx to true black with deeper, darker surfaces.",
       "author": "Luky_cz <975732907316506646> (https://github.com/Lukycz9876 \"GitHub\")",
+      "icon": "ThemeMidnightIcon",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.0"
       },
       "versions": {
         "1.0.0": {
           "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.true-onyx@1.0.0.zip",
-          "sha256": "b2daa7dd42b72b7824b76b6d7637f16e5da1019f96cc0ead507117f0c26031c4",
-          "size": 1253,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {
-              "version": "*"
-            },
-            "valenced.api.themes": {
-              "version": "*"
-            }
-          }
-        },
-        "1.0.1": {
-          "url": "https://lukycz9876.github.io/Valenced-Themes/pool/luky-cz.true-onyx@1.0.1.zip",
-          "sha256": "083a85c0c698671a37790d15e0c78b1c8e37525afd35ab039ad1c36b351d68d3",
-          "size": 1311,
+          "sha256": "2c06e8d3bc208c96713dee2e5f7daad0d373cd0ffa67a5af5be6caf2c7e0a601",
+          "size": 1327,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
